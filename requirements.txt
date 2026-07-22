@@ -5,3 +5,5 @@ seaborn
 plotly
 streamlit
 statsmodels
+scikit-learn
+openpyxl
